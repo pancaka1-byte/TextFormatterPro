@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TextFormatterPro</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📝 TextFormatterPro</h1>
+
+<textarea id="input" placeholder="Tempel teks di sini..."></textarea>
+
+<div class="toolbar">
+
+<button onclick="toUpper()">UPPER</button>
+
+<button onclick="toLower()">lower</button>
+
+<button onclick="toTitle()">Capitalize</button>
+
+<button onclick="toSentence()">Sentence</button>
+
+</div>
+
+<div class="toolbar">
+
+<button onclick="copyText()">Copy</button>
+
+<button onclick="clearText()">Clear</button>
+
+</div>
+
+<textarea id="output" readonly placeholder="Hasil muncul di sini"></textarea>
+
+<div class="status">
+
+<span>Words :
+<b id="words">0</b></span>
+
+<span>Chars :
+<b id="chars">0</b></span>
+
+<span>Lines :
+<b id="lines">0</b></span>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
